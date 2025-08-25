@@ -1,0 +1,814 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Study Hall College</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            line-height: 1.6;
+        }
+        
+        header {
+            background-color: #8B0000;
+            color: white;
+            text-align: center;
+            padding: 1.5rem;
+        }
+        
+        nav {
+            background: #333;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+        
+        nav a {
+            color: white;
+            padding: 0.75rem 1.5rem;
+            text-decoration: none;
+        }
+        
+        nav a:hover {
+            background-color: #444;
+        }
+        
+        .hero {
+            width: 100%;
+        }
+        
+        .hero img {
+            width: 100%;
+            height: auto;
+            max-height: 400px;
+            object-fit: cover;
+        }
+        
+        .container {
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+            padding: 2rem;
+            gap: 2rem;
+        }
+        
+        .form-box {
+            flex: 1 1 400px;
+            max-width: 500px;
+            padding: 2rem;
+            border-radius: 10px;
+            box-shadow: 0 0 12px rgba(0, 0, 0, 0.1);
+        }
+        
+        .login-form {
+            background-color: #d0f0d0;
+        }
+        
+        .register-form {
+            background-color: #f8d0d0;
+        }
+        
+        h2 {
+            color: #8B0000;
+            margin-bottom: 1rem;
+        }
+        
+        label {
+            display: block;
+            margin-top: 1rem;
+            margin-bottom: 0.25rem;
+        }
+        
+        input[type="text"],
+        input[type="password"],
+        input[type="email"] {
+            width: 100%;
+            padding: 0.6rem;
+            margin-bottom: 0.8rem;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+        
+        input[type="submit"] {
+            background-color: #8B0000;
+            color: white;
+            padding: 0.7rem;
+            border: none;
+            border-radius: 5px;
+            width: 100%;
+            font-size: 1rem;
+            cursor: pointer;
+            margin-top: 1rem;
+        }
+        
+        input[type="submit"]:hover {
+            background-color: #a40000;
+        }
+        
+        footer {
+            background-color: #8B0000;
+            color: white;
+            text-align: center;
+            padding: 1rem;
+            margin-top: 2rem;
+        }
+        
+        @media (max-width: 768px) {
+            .container {
+                flex-direction: column;
+                padding: 1rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Study Hall College</h1>
+    </header>
+
+    <div class="hero">
+        <img src="https://assets.onecompiler.app/3waksw7a5/43mebz93q/study%20hall%201.webp">
+    </div>
+
+    <!DOCTYPE html>
+    <html lang="en">
+
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Study Hall College - </title>
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" />
+        <style>
+            body {
+                margin: 0;
+                font-family: Arial, sans-serif;
+            }
+            /* Shared Styles */
+            
+            .centered-container {
+                min-height: 100vh;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                background: url('https://assets.onecompiler.app/3waksw7a5/43mebz93q/study%20hall%201.webp') no-repeat center center;
+                background-size: cover;
+                flex-direction: column;
+                padding: 20px;
+            }
+            
+            .form-box {
+                background-color: rgba(255, 0, 0, 0.85);
+                color: white;
+                padding: 30px;
+                border-radius: 10px;
+                width: 100%;
+                max-width: 350px;
+                box-shadow: 0 0 10px black;
+            }
+            
+            h1.title {
+                margin-bottom: 20px;
+                text-align: center;
+                background-color: rgba(0, 0, 0, 0.7);
+                padding: 15px;
+                border-radius: 10px;
+                font-size: 28px;
+                color: #fff;
+            }
+            
+            input,
+            textarea,
+            button {
+                width: 100%;
+                padding: 10px;
+                margin: 10px 0;
+                border: none;
+                border-radius: 5px;
+                font-size: 16px;
+            }
+            
+            button {
+                background-color: darkgreen;
+                color: white;
+                font-weight: bold;
+                cursor: pointer;
+            }
+            
+            .toggle-link {
+                text-align: center;
+                margin-top: 10px;
+                cursor: pointer;
+                text-decoration: underline;
+            }
+            /* Main Website Content */
+            
+            .main-content {
+                display: none;
+                background-color: #e5ffe5;
+                color: #333;
+            }
+            
+            header,
+            footer {
+                background-color: #004d00;
+                padding: 15px;
+                text-align: center;
+                color: white;
+            }
+            
+            .navbar {
+                margin-top: 10px;
+            }
+            
+            .navbar a {
+                color: white;
+                padding: 10px 15px;
+                display: inline-block;
+                text-decoration: none;
+                font-weight: bold;
+            }
+            
+            .navbar a:hover {
+                background-color: darkgreen;
+                border-radius: 5px;
+            }
+            
+            main {
+                padding: 20px;
+            }
+            
+            .student-info-table {
+                width: 100%;
+                border-collapse: collapse;
+                margin-top: 20px;
+            }
+            
+            .student-info-table th,
+            .student-info-table td {
+                padding: 12px;
+                border: 1px solid #ccc;
+                text-align: left;
+            }
+            
+            .student-info-table th {
+                background-color: #007a00;
+                color: white;
+            }
+            /* Responsive */
+            
+            @media (max-width: 600px) {
+                .form-box {
+                    width: 90%;
+                }
+                .navbar {
+                    display: flex;
+                    flex-direction: column;
+                }
+                .student-info-table th,
+                .student-info-table td {
+                    font-size: 14px;
+                }
+            }
+        </style>
+    </head>
+
+    <body>
+
+        <!-- Login/Register Page -->
+        <div class="centered-container" id="authPage">
+            <h1 class="title">Welcome To Study Hall</h1>
+
+            <!-- Login Form -->
+            <div class="form-box" id="loginForm">
+                <h2>Login</h2>
+                <form onsubmit="login(event)">
+                    <input type="text" id="loginUsername" placeholder="Username" required />
+                    <input type="password" id="loginPassword" placeholder="Password" required />
+                    <button type="submit">Login</button>
+                </form>
+                <div class="toggle-link" onclick="toggleForms('register')">New user? Register here</div>
+            </div>
+
+            <!-- Registration Form -->
+            <div class="form-box" id="registerForm" style="display: none;">
+                <h2>Register</h2>
+                <form onsubmit="register(event)">
+                    <input type="text" placeholder="Full Name" required />
+                    <input type="email" placeholder="Email" required />
+                    <input type="text" placeholder="Username" required />
+                    <input type="password" placeholder="Password" required />
+                    <button type="submit">Register</button>
+                </form>
+                <div class="toggle-link" onclick="toggleForms('login')">Already have an account? Login</div>
+            </div>
+        </div>
+
+        <!-- Main Website Content -->
+        <div class="main-content" id="mainContent">
+            <header>
+                <h1>Welcome to Study Hall College</h1>
+                <nav class="navbar">
+                    <a href="Home">Home</a>
+                    <a href="#about">About</a>
+                    <a href="#students">Best Alumni</a>
+                    <a href="#notice">Notices</a>
+                    <a href="#contact">Contact</a>
+                </nav>
+            </header>
+
+            <main>
+                <!-- Home -->
+                <section id="Home">
+                    <h2>Home</h2>
+                    <img src="https://assets.onecompiler.app/3waksw7a5/43mebz93q/study%20hall%201.webp">
+                </section>
+                <!DOCTYPE html>
+                <html lang="en">
+
+                <head>
+                    <meta charset="UTF-8" />
+                    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+                    <title>YouTube Video & Search - College Website</title>
+                    <style>
+                        body {
+                            font-family: 'Segoe UI', sans-serif;
+                            background-color: #f4f6f8;
+                            margin: 0;
+                            padding: 20px;
+                        }
+                        
+                        .container {
+                            max-width: 800px;
+                            margin: auto;
+                            background-color: #fff;
+                            padding: 25px;
+                            border-radius: 12px;
+                            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+                        }
+                        
+                        h2 {
+                            text-align: center;
+                            color: #002147;
+                            margin-bottom: 20px;
+                        }
+                        
+                        .video-wrapper {
+                            position: relative;
+                            padding-bottom: 56.25%;
+                            /* 16:9 aspect ratio */
+                            height: 0;
+                            overflow: hidden;
+                            border-radius: 10px;
+                            margin-bottom: 30px;
+                        }
+                        
+                        .video-wrapper iframe {
+                            position: absolute;
+                            top: 0;
+                            left: 0;
+                            width: 100%;
+                            height: 100%;
+                            border: none;
+                        }
+                        
+                        .search-box {
+                            text-align: center;
+                        }
+                        
+                        .search-box input[type="text"] {
+                            width: 70%;
+                            padding: 12px;
+                            font-size: 16px;
+                            border: 1px solid #ccc;
+                            border-radius: 8px;
+                            outline: none;
+                        }
+                        
+                        .search-box button {
+                            padding: 12px 20px;
+                            background-color: #ff0000;
+                            color: white;
+                            border: none;
+                            border-radius: 8px;
+                            font-size: 16px;
+                            margin-top: 10px;
+                            cursor: pointer;
+                        }
+                        
+                        .search-box button:hover {
+                            background-color: #cc0000;
+                        }
+                        
+                        @media (max-width: 600px) {
+                            .search-box input[type="text"] {
+                                width: 100%;
+                                margin-bottom: 10px;
+                            }
+                            .search-box button {
+                                width: 100%;
+                            }
+                        }
+                    </style>
+                </head>
+
+                <body>
+
+                    <div class="container">
+                        <iframe width="560" height="315" src="https://www.youtube.com/embed/wtS5q_F8v90?si=DsDW1z5X6m0eUyBZ" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                            <h2>Featured Study Video</h2>
+                            referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+                        <div class="video-wrapper">
+                            <iframe src="https://www.youtube.com/embed/j5IzIogRg7E" title="YouTube video" allowfullscreen></iframe>
+                        </div>
+
+                        <div class="search-box">
+                            <h2>Search More Topics on YouTube</h2>
+                            <input type="text" id="searchInput" placeholder="e.g. Java OOPs, Computer Architecture, BCA">
+                            <br />
+                            <button onclick="searchYouTube()">Search</button>
+                        </div>
+                    </div>
+
+                    <script>
+                        function searchYouTube() {
+                            const query = document.getElementById('searchInput').value.trim();
+                            if (query !== "") {
+                                const youtubeURL = `https://www.youtube.com/results?search_query=${encodeURIComponent(query)}`;
+                                window.open(youtubeURL, '_blank');
+                            } else {
+                                alert("Please enter a topic to search.");
+                            }
+                        }
+                    </script>
+
+                </body>
+
+                </html>
+
+                <!-- About -->
+                <section id="about">
+                    <h2>About Study Hall</h2>
+                    <p>Established in 2016, Study Hall College (SHC) is among the best colleges in Lucknow, Uttar Pradesh. With a caring spirit, we focus on a holistic, life-outcome-oriented, critical social and political pedagogy. We are dedicated to high
+                        standards of academic excellence, creativity, and innovation. Our approach has been proven right by the success of our students, who come from all socio-economic backgrounds from both rural and urban regions.</p>
+                    <!DOCTYPE html>
+                    <html lang="en">
+
+                    <head>
+                        <meta charset="UTF-8" />
+                        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+                        <title>Study Hall - College Video</title>
+                    </head>
+
+                    <body>
+
+                        <h1>Welcome to Study Hall College</h1>
+                        <p>Watch our introduction video below:</p>
+
+                        <!-- Embed YouTube Video -->
+                        <div style="max-width: 800px; margin: auto;">
+                            <iframe width="560" height="315" src="https://www.youtube.com/embed/MfvIhP3K2vA?si=IJqWVF4tDDHlpkKR" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                                referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+                            </iframe>
+                        </div>
+
+                    </body>
+
+                    </html>
+                    <!DOCTYPE html>
+                    <html lang="en">
+
+                    <head>
+                        <meta charset="UTF-8" />
+                        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+                        <title>Image Slider</title>
+                        <style>
+                            body {
+                                margin: 0;
+                                font-family: Arial, sans-serif;
+                                background: #f4f4f4;
+                            }
+                            
+                            .slider {
+                                position: relative;
+                                max-width: 1000px;
+                                margin: 50px auto;
+                                overflow: hidden;
+                                border-radius: 10px;
+                                box-shadow: 0 0 15px rgba(0, 0, 0, 0.2);
+                            }
+                            
+                            .slides {
+                                display: flex;
+                                transition: transform 10s ease-in;
+                                width: 300%;
+                            }
+                            
+                            .slides img {
+                                width: 120%;
+                                height: 500px;
+                                object-fit: cover;
+                            }
+                            
+                            .navigation {
+                                position: absolute;
+                                width: 100%;
+                                top: 50%;
+                                display: flex;
+                                justify-content: space-between;
+                                transform: translateY(-50%);
+                            }
+                            
+                            .prev,
+                            .next {
+                                background-color: rgba(0, 0, 0, 0.5);
+                                color: white;
+                                border: none;
+                                font-size: 2rem;
+                                padding: 10px 20px;
+                                cursor: pointer;
+                                border-radius: 5px;
+                            }
+                            
+                            .prev:hover,
+                            .next:hover {
+                                background-color: rgba(0, 0, 0, 0.7);
+                            }
+                            
+                            @media (max-width: 768px) {
+                                .slides img {
+                                    height: 300px;
+                                }
+                            }
+                        </style>
+                    </head>
+
+                    <body>
+
+                        <div class="slider">
+                            <div class="slides" id="slides">
+                                <img src="https://assets.onecompiler.app/3waksw7a5/43medawm7/drtygvhugf8il4613.jpg" alt="Slide 1">
+                                <img src="https://assets.onecompiler.app/3waksw7a5/43medawm7/Study_Hall_College.jpg" alt="Slide 2">
+                                <img src="https://assets.onecompiler.app/3waksw7a5/43mebz93q/study%20hall%201.webp" alt="Slide 3">
+                            </div>
+
+                            <script>
+                                let slideIndex = 3;
+
+                                function moveSlide(direction) {
+                                    const slides = document.getElementById("slides");
+                                    const totalSlides = slides.children.length;
+
+                                    slideIndex += direction;
+                                    if (slideIndex < 0) slideIndex = totalSlides - 0;
+                                    if (slideIndex >= totalSlides) slideIndex = 0;
+
+                                    slides.style.transform = `translateX(-${slideIndex * 100}%)`;
+                                }
+
+                                // Auto-slide every 5 seconds
+                                setInterval(() => {
+                                    moveSlide(1);
+                                }, 5000);
+                            </script>
+                            <!DOCTYPE html>
+                            <html lang="en">
+
+                            <head>
+                                <meta charset="UTF-8" />
+                                <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+                                <title>Student Assistant STUDY HALL College</title>
+                                <style>
+                                    * {
+                                        box-sizing: border-box;
+                                        margin: 0;
+                                        padding: 0;
+                                    }
+                                    
+                                    body {
+                                        font-family: 'Segoe UI', sans-serif;
+                                        background-color: #f4f6f8;
+                                    }
+                                    
+                                    header {
+                                        background-color: #002147;
+                                        color: white;
+                                        padding: 20px;
+                                        text-align: center;
+                                    }
+                                    
+                                    nav {
+                                        background-color: #003366;
+                                        display: flex;
+                                        flex-wrap: wrap;
+                                        justify-content: center;
+                                        padding: 10px;
+                                    }
+                                    
+                                    nav a {
+                                        color: white;
+                                        margin: 10px;
+                                        text-decoration: none;
+                                        font-weight: bold;
+                                    }
+                                    
+                                    nav a:hover {
+                                        text-decoration: underline;
+                                    }
+                                    
+                                    .container {
+                                        padding: 20px;
+                                        max-width: 1200px;
+                                        margin: auto;
+                                    }
+                                    
+                                    .card-grid {
+                                        display: grid;
+                                        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+                                        gap: 20px;
+                                    }
+                                    
+                                    .card {
+                                        background-color: white;
+                                        border-radius: 10px;
+                                        box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+                                        padding: 20px;
+                                    }
+                                    
+                                    .card h3 {
+                                        margin-bottom: 10px;
+                                        color: #002147;
+                                    }
+                                    
+                                    .card p {
+                                        font-size: 14px;
+                                        color: #333;
+                                    }
+                                    
+                                    .footer {
+                                        background-color: #002147;
+                                        color: white;
+                                        text-align: center;
+                                        padding: 15px;
+                                        margin-top: 30px;
+                                    }
+                                    
+                                    @media (max-width: 600px) {
+                                        nav {
+                                            flex-direction: column;
+                                        }
+                                    }
+                                </style>
+                            </head>
+
+                            <body>
+
+                                <header>
+                                    <h1>Welcome to Your Study Assistant</h1>
+                                    <p>STUDY HALL College | Student Dashboard</p>
+                                </header>
+
+                                <nav>
+                                    <a href="#">Dashboard</a>
+                                    <a href="#">Timetable</a>
+                                    <a href="#">Study Plan</a>
+                                    <a href="#">Resources</a>
+                                    <a href="#">Help</a>
+                                </nav>
+
+                                <div class="container">
+                                    <div class="card-grid">
+                                        <div class="card">
+                                            <h3>Today's Schedule</h3>
+                                            <p>📚 9:00 AM - Data Structures<br>🧮 11:00 AM - Mathematics<br>🧪 2:00 PM - PYTHON Lab</p>
+                                        </div>
+
+                                        <div class="card">
+                                            <h3>Study Plan</h3>
+                                            <p>• Revise Unit 3 of Algorithms<br>• Practice previous year papers<br>• Watch recorded lecture on DBMS</p>
+                                        </div>
+
+                                        <div class="card">
+                                            <h3>Resources</h3>
+                                            <p><a href="#">Lecture Notes</a><br><a href="#">Video Tutorials</a><br><a href="#">Library Access</a></p>
+                                        </div>
+
+                                        <div class="card">
+                                            <h3>Notifications</h3>
+                                            <p>✔️ Assignment 2 due on 5th Aug<br>❗Internal exam on 12th Aug<br>📢 Seminar on AI - 6th Aug</p>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="footer">
+                                </div>
+
+                            </body>
+
+                            </html>
+
+                    </body>
+
+                    </html>
+
+                </section>
+
+                <!-- Best Alumni -->
+                <section id="Best Alumni">
+                    <h2>Best Alumni</h2>
+                    <table class="Best Alumni">
+                        <thead>
+                            <tr>
+                                <th>Roll No</th>
+                                <th>Name</th>
+                                <th>Course</th>
+                                <th>Year</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>101</td>
+                                <td>Ravi Kumar</td>
+                                <td>BCA</td>
+                                <td>3rd</td>
+                            </tr>
+                            <tr>
+                                <td>102</td>
+                                <td>Anjali Sharma</td>
+                                <td>BCom</td>
+                                <td>3rd</td>
+                            </tr>
+                            <tr>
+                                <td>103</td>
+                                <td>Amit Verma</td>
+                                <td>BJMC</td>
+                                <td>3rd</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </section>
+
+                <!-- Notices -->
+                <section id="notice">
+                    <h2>Notice Board</h2>
+                    <ul>
+                        <li>July 10, 2025: College Reopens</li>
+                        <li>August 15, 2025: Independence Day Celebration</li>
+                        <li>September 5, 2025: Teacher’s Day Program</li>
+                    </ul>
+                </section>
+
+                <!-- Contact -->
+                <section id="contact">
+                    <h2>Contact Us</h2>
+                    <form>
+                        <input type="text" placeholder="Your Name" required />
+                        <input type="email" placeholder="Email Address" required />
+                        <textarea placeholder="Your Message" required></textarea>
+                        <button type="submit">Submit</button>
+                    </form>
+                </section>
+            </main>
+
+            <script>
+                function toggleForms(formType) {
+                    document.getElementById("loginForm").style.display = formType === 'register' ? "none" : "block";
+                    document.getElementById("registerForm").style.display = formType === 'register' ? "block" : "none";
+                }
+
+                function login(e) {
+                    e.preventDefault();
+                    // Simulate authentication success
+                    document.getElementById("authPage").style.display = "none";
+                    document.getElementById("mainContent").style.display = "block";
+                }
+
+                function register(e) {
+                    e.preventDefault();
+                    alert("Registration successful! Please login.");
+                    toggleForms('login');
+                }
+            </script>
+
+    </body>
+
+    </html>
+
+    <footer>
+        &copy; 2025 Study Hall College. All rights reserved.
+    </footer>
+
+</body>
+
+</html>
